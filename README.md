@@ -1,25 +1,14 @@
-# Outlier Skills
+# NeuroNurse
 
-Claude Code skills for the Outlier Unity project. Releases only: grab a zip from the Releases page.
-
-## Skills
-
-| Skill | What it does |
-| --- | --- |
-| `outlier-architecture` | How games are built on the shared loop, manager and formatter base classes. Read before writing a new game. |
-| `outlier-migrate-intervention` | Moves an older game onto those base classes without changing what it sends or how it plays. |
-| `outlier-api` | Reference for the backend routes: auth, request bodies, responses and gotchas. |
-| `outlier-analytics` | Maps where each game sends analytics and where tracking can be added cheaply. |
-| `outlier-docs` | Writes project docs in the house style. |
-| `outlier-pr` | Writes pull request descriptions in the team format. |
-| `outlier-review` | Reviews a branch or PR for this project's usual traps and reports ranked findings. |
-| `outlier-verify` | Proves a change works: full compile, console checks, scene checks and a play-through. |
-| `outlier-hipaa-audit` | Audits the client and backend against HIPAA technical safeguards. |
+NeuroNurse is a macOS app from Outlier Technology with interactive movement and music activities. It uses your webcam to follow your movement and respond to it as you play.
 
 ## Install
 
-1. Download and unzip the latest release.
-2. Copy the skill folders into your project's `.claude/skills/` (or `~/.claude/skills/` for all projects).
-3. Restart Claude Code.
+1. Download `NeuroNurse_MACOS v0.1.0.dmg` from the [Releases](../../releases) page.
+2. Open the dmg and drag the app into Applications.
+3. The first time you open it, right-click the app and choose **Open**. If macOS still blocks it, run `xattr -dr com.apple.quarantine "/Applications/NeuroNurse_MACOS v0.1.0.app"` in Terminal.
+4. Allow camera access when asked.
 
-The skills assume the Outlier Unity project layout, so they are only useful inside it.
+## Signing in
+
+You'll need to have your email registered by a clinician at [register.outliertechnology.com](https://register.outliertechnology.com) before you can sign in. Once it's registered, sign in with Google or with your email and password.
