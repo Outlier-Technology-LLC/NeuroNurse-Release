@@ -4,14 +4,14 @@ NeuroNurse is a macOS and Windows app from Outlier Technology with interactive m
 
 ## Install (macOS)
 
-1. Download `NeuroNurse_MACOS v1.0.0.dmg` from the [Releases](../../releases) page.
+1. Download `NeuroNurse_MACOS.dmg` from the [Releases](../../releases) page.
 2. Open the dmg and drag the app into Applications.
 3. The first time you open it, right-click the app and choose **Open**. If macOS still blocks it, run `xattr -dr com.apple.quarantine "/Applications/NeuroNurse_MACOS v0.1.0.app"` in Terminal.
 4. Allow camera access when asked.
 
 ## Install (Windows)
 
-1. Download `NeuroNurse_win64_v1.0.0.zip` from the [Releases](../../releases) page (the **NeuroNurse Windows v1.0.0** release).
+1. Download `NeuroNurse_win64.zip` from the [Releases](../../releases) page (the **NeuroNurse Windows v1.0.0** release).
 2. Right-click the zip and choose **Extract All**. Don't run the app from inside the zip.
 3. Open the extracted `outlier-win64` folder and double-click `outlier.exe`. Keep all the files in that folder together.
 4. If Windows SmartScreen warns about an unknown app, choose **More info**, then **Run anyway**.
