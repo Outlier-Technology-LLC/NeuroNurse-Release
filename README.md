@@ -4,7 +4,7 @@ NeuroNurse is a macOS app from Outlier Technology with interactive movement and 
 
 ## Install
 
-1. Download `NeuroNurse_MACOS v0.1.0.dmg` from the [Releases](../../releases) page.
+1. Download `NeuroNurse_MACOS v1.0.0.dmg` from the [Releases](../../releases) page.
 2. Open the dmg and drag the app into Applications.
 3. The first time you open it, right-click the app and choose **Open**. If macOS still blocks it, run `xattr -dr com.apple.quarantine "/Applications/NeuroNurse_MACOS v0.1.0.app"` in Terminal.
 4. Allow camera access when asked.
